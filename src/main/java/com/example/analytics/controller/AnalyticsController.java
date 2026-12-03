@@ -32,7 +32,7 @@ public class AnalyticsController {
 
 	 
     
-    @GetMapping("/event-summary")
+    @GetMapping("/eventSummary")
     public ResponseEntity<?> getEventSummary(
             @RequestHeader( "X-API-KEY") String apiKey,
             @RequestParam(required = false) String event,
@@ -89,7 +89,7 @@ public class AnalyticsController {
     }
 
    
-    @GetMapping("/user-stats")
+    @GetMapping("/userStats")
     public  UserStatsDTO getUserStats(@RequestHeader("X-API-KEY") String apiKey,@RequestParam String userId) {
         return eventService.getUserStats(apiKey,userId);
     }
